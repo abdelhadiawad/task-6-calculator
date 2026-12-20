@@ -3,8 +3,13 @@
 
 using namespace std;
 
-int main(){
+double subtract(double a, double b) {
+    return a - b;
+}
 
-
+int main() {
+    double a, b;
+    cin >> a >> b;
+    cout << subtract(a, b) << endl;
     return 0;
 }
